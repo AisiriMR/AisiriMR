@@ -37,18 +37,7 @@ class AisiriRajashekar:
     def __init__(self):
         self.role         = "Full-Stack + AI/ML Engineer"
         self.education    = "MS in Computer Science @ Stevens Institute of Technology (GPA: 3.9/4.0, May 2027)"
-        self.focus        = [
-            "Full-Stack Web Development",
-            "Machine Learning & AI Systems",
-            "Cloud & Distributed Infrastructure (AWS, Docker, Kubernetes)",
-        ]
-        self.currently    = "<!-- TODO: e.g. Building an AI-powered ... at ... -->"
-        self.learning     = "<!-- TODO: e.g. LLM agent orchestration, distributed systems at scale -->"
-        self.open_to      = ["Research Collaborations", "Internships", "Full-time Roles"]
-        self.reach_me_at  = "aisirirajashekar@gmail.com"
 
-    def fun_fact(self):
-        return "<!-- TODO: one short, personal line about you -->"
 ```
 
 <br/>
