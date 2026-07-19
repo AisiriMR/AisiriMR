@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A5F&height=220&section=header&text=Aisiri%20Rajashekar&fontSize=42&fontColor=4FD1C5&fontAlignY=35&animation=fadeIn&desc=Open%20to%20collaborations%20-%20let's%20build%20something%20great%20together&descAlignY=58&descSize=18&descColor=E2E8F0" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A5F&height=220&section=header&text=Hey%20there%2C%20I%27m%20Aisiri&fontSize=42&fontColor=4FD1C5&fontAlignY=35&animation=fadeIn&desc=Open%20to%20collaborations%20-%20let's%20build%20something%20great%20together&descAlignY=58&descSize=18&descColor=E2E8F0" width="100%"/>
 
 <br/>
 
