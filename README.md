@@ -118,15 +118,13 @@ class AisiriRajashekar:
   Set them at: https://github.com/AisiriMR -> Customize your pins (up to 6 repos).
   Nothing else to do here; leaving this header as a signpost for now.
 -->
-*(Pin up to 6 repos from* [*github.com/AisiriMR?tab=repositories*](https://github.com/AisiriMR?tab=repositories) *— they'll display automatically below this README.)*
+
 
 </div>
 
 <br/>
 
 <div align="center">
-
-### 📈 Contribution activity
 
 <!-- Native GitHub contribution graph renders automatically below this README — no embed needed. -->
 
