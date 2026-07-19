@@ -117,18 +117,6 @@ class AisiriRajashekar:
 </div>
 
 ```
-📦 Currently Building
-├── 🚀 <!-- TODO: Project Name #1 -->
-│   ├── Stack: <!-- TODO: e.g. Next.js, FastAPI, PostgreSQL -->
-│   └── <!-- TODO: one-line description of what it does / why -->
-│
-├── 🤖 <!-- TODO: Project Name #2 -->
-│   ├── Stack: <!-- TODO: e.g. LangChain, OpenAI API, Pinecone -->
-│   └── <!-- TODO: one-line description of what it does / why -->
-│
-└── 🔧 <!-- TODO: Project Name #3 -->
-    ├── Stack: <!-- TODO: e.g. Docker, Kubernetes, AWS -->
-    └── <!-- TODO: one-line description of what it does / why -->
 ```
 
 <br/>
@@ -154,7 +142,6 @@ class AisiriRajashekar:
 ### 📈 Contribution activity
 
 <!-- Native GitHub contribution graph renders automatically below this README — no embed needed. -->
-*(Your contribution graph renders natively here — nothing in this README blocks it.)*
 
 </div>
 
