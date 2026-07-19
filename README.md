@@ -112,19 +112,6 @@ class AisiriRajashekar:
 
 <div align="center">
 
-### 🏗️ What I'm building
-
-</div>
-
-```
-```
-
-<br/>
-
-<div align="center">
-
-### 📌 Pinned repositories
-
 <!--
   Pinned repos are a native GitHub profile feature, not README markup —
   they render automatically as cards right below this README on your Overview tab.
